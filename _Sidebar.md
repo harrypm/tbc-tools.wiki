@@ -6,6 +6,14 @@
 - <img src="https://github.com/harrypm/vhs-decode/assets/56382624/ab2bf79c-22b6-4b82-87f4-31982be47dc8" width="15" height="">  [Windows](Windows-Build)
 - <img src="https://github.com/harrypm/vhs-decode/assets/56382624/d91c60fb-da05-4112-8b1a-ba2d4181f32e" width="15" height="">  [MacOS](MacOS-Build)
 
+
+## User Guides
+
+- [Basic Use]()
+- [Align, Cut & Export]()
+- [Subtitles & Timecode](Working-with-metadata)
+
+
 ## The Decode Family
 
 - [VHS (Tape Media) Decode](https://github.com/oyvindln/vhs-decode#readme)
@@ -19,12 +27,6 @@
 - [MISRC](https://github.com/Stefan-Olt/MISRC)
 - [CX Cards & Clockgen Mod](github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod)
 - [Domesday Duplicator - DdD](https://github.com/harrypm/DomesdayDuplicator/wiki/)
-
-## How-to guides
-
-- [TBC Video Export](https://github.com/oyvindln/vhs-decode/wiki/TBC-to-Video-Export-Guide)
-- [Working with multiple discs](Working-with-multiple-discs)
-- [Working with subtitles](Working-with-subtitles)
 
 ## Tools
 
@@ -40,6 +42,9 @@
 - [ld-lds-converter](ld-lds-converter)
 - [ld-chroma-encoder](ld-chroma-encoder)
 - [efm-decoder](efm-decoder)
+- [tbc-metadata-converter](tbc-metadata-converter)
+- [tbc-audio-align](tbc-audio-align)
+- [tbc-video-export](tbc-video-export)
 
 ## Scripts
 
@@ -55,6 +60,6 @@
 
 ## Support
 
-- [Submitting a bug report](Submitting-a-bug-report)
-- [Discord / IRC / Facebook](Social-Media)
+- [Submit a bug report](Submitting-a-bug-report)
+- [Community](Social-Media)
 - [Donations](Donations)
