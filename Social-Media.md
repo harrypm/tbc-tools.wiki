@@ -8,22 +8,8 @@ There is a quite active Discord server of which most current development and usa
 
 [The Domesday86 Discord Server](https://discord.com/invite/pVVrrxd)
 
-## Facebook
-
-There is a project group available on Facebook which you are welcome to join for details about the progress of the project, new feature demonstrations and general project discussions:
-
-[The Domesday86 Project Facebook Group](https://www.facebook.com/groups/2070493199906024/)
-
-## Legacy IRC
-
-We still have an IRC that is linked to the Discord for those interested but do not wish to join Discord.
-
-However this is limited to only one channel of sevreal inside the server and lacks access to the years of serchable messages.
-
-[Libera IRC](https://web.libera.chat/) #domesday86
-
 ## Reddit
 
-There is a semi-active reddit for vhs-decode project currently.
+There is a dedicated sub-reddit ware you will find most users and the updates/changes talked about.
 
 [vhs-decode sub-reddit](https://www.reddit.com/r/vhsdecode/)
