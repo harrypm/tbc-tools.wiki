@@ -1,6 +1,6 @@
 # TBC Tools Wiki
 
-<img src="assets/logo/TBC-Tools-2026-Logo.png" width="200" height="">
+<img src="assets/logo/TBC-Tools-2026-Logo.png" width="300" height="">
 
 This is the tbc tools Wiki written and maintained by [Harry Munday](https://github.com/harrypm) (harry@opcomedia.com)
 
