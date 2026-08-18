@@ -4,11 +4,15 @@ Previous Page [Installation](Installation) | [Home](Home)
 
 Next Page [MacOS Build](MacOS-Build) | [Linux Build](Linux-Build)
 
-<img src="assets/tbc-tools/v3.x.x/ld-analyse_5fXW9Fn0H9.png" width="600" alt="ld-analyse">
+<img src="assets/tbc-tools/v3.x.x/analyse-vhs-decode-svhs-&-scopes.png" width="600" alt="ld-analyse">
 
-> TBC Tools (`ld-analyse`) on Windows.
+> TBC Tools (`ld-analyse`) — the GUI analysis & export hub of the tbc-tools suite.
 
 These instructions cover installing and building **tbc-tools** only — the post-decode TBC processing toolchain. It consumes `.tbc` files produced by the RF decode projects; the decoders themselves are separate repositories and are not covered here.
+
+- [VHS Decode](https://github.com/oyvindln/vhs-decode/releases) (Python)
+- [Tape Decode](https://github.com/harrypm/tape-decode-rust-gui/releases/) (Real-Time Rust Version)
+
 
 ## Downloads
 
