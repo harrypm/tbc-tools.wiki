@@ -2,9 +2,17 @@
 
 ## Installation
 
-- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/a46c6dc3-938b-415b-b86d-909c8815cf44" width="15" height="">  [Linux](Installation)
-- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/ab2bf79c-22b6-4b82-87f4-31982be47dc8" width="15" height="">  [Windows](https://github.com/oyvindln/vhs-decode/wiki/Windows-Build)
-- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/d91c60fb-da05-4112-8b1a-ba2d4181f32e" width="15" height="">  [MacOS](https://github.com/oyvindln/vhs-decode/wiki/MacOS-Build)
+- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/a46c6dc3-938b-415b-b86d-909c8815cf44" width="15" height="">  [Linux](Linux-Build)
+- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/ab2bf79c-22b6-4b82-87f4-31982be47dc8" width="15" height="">  [Windows](Windows-Build)
+- <img src="https://github.com/harrypm/vhs-decode/assets/56382624/d91c60fb-da05-4112-8b1a-ba2d4181f32e" width="15" height="">  [MacOS](MacOS-Build)
+
+
+## User Guides
+
+- [Basic Use]()
+- [Align, Cut & Export]()
+- [Subtitles & Timecode](Working-with-metadata)
+
 
 ## The Decode Family
 
@@ -14,22 +22,11 @@
 - [CD Decode](https://github.com/happycube/cd-decode)
 - [MUSE Decode](https://bitbucket.org/staffanulfberg/ldaudio/src/master/musecpp/)
 
-## Hardware 
+## Hardware Platforms 
 
-- [Domesday Duplicator - DdD](Domesday-Duplicator)
-- [CX Cards & CXADC](https://github.com/oyvindln/vhs-decode/wiki/CX-Cards#what-is-a-cx-card)
-- [FL2K TBC to CVBS/S-Video Playback](https://github.com/oyvindln/vhs-decode/wiki/TBC-To-Analogue)
-
-## How-to guides
-
-- [Basic usage](Basic-usage-of-ld-decode)
-- [TBC Video Export](https://github.com/oyvindln/vhs-decode/wiki/TBC-to-Video-Export-Guide)
-- [PAL decode guide](Creating-video-from-PAL-decodes)
-- [NTSC decode guide](Creating-video-from-NTSC-decodes)
-- [Working with multiple discs](Working-with-multiple-discs)
-- [Working with subtitles](Working-with-subtitles)
-- [Archiving LaserActive Discs](https://techdocs.exodusemulator.com/Console/PioneerLaserActive/Archiving.html)
-- [Disc images to download](Disc-images-to-download)
+- [MISRC](https://github.com/Stefan-Olt/MISRC)
+- [CX Cards & Clockgen Mod](github.com/oyvindln/vhs-decode/wiki/Clockgen-Mod)
+- [Domesday Duplicator - DdD](https://github.com/harrypm/DomesdayDuplicator/wiki/)
 
 ## Tools
 
@@ -45,6 +42,9 @@
 - [ld-lds-converter](ld-lds-converter)
 - [ld-chroma-encoder](ld-chroma-encoder)
 - [efm-decoder](efm-decoder)
+- [tbc-metadata-converter](tbc-metadata-converter)
+- [tbc-audio-align](tbc-audio-align)
+- [tbc-video-export](tbc-video-export)
 
 ## Scripts
 
@@ -54,23 +54,12 @@
 
 ## Development
 
-- [JSON metadata](JSON-metadata-format)
+- [Metadata Formats](metadata-formats)
 - [File formats](File-formats)
-- [ld-decode Filter tuning](ld-decode-Filter-tuning-parameters)
-- [ld-decode Framing](ld-decode-Framing-(technical-notes))
 - [Download & Contribute Test Samples](https://github.com/oyvindln/vhs-decode/wiki/Submitting-&-Downloading-Sample-Data)
 
 ## Support
 
-- [Submitting a bug report](Submitting-a-bug-report)
-- [Discord / IRC / Facebook](Social-Media)
-- [ld-decode on the web](ld-decode-on-the-web)
+- [Submit a bug report](Submitting-a-bug-report)
+- [Community](Social-Media)
 - [Donations](Donations)
-
-## Misc
-
-- [Vapoursynth median stacking guide](TBC-median-stacking-guide)
-- [Tony's GNU Radio Scripts](https://github.com/tandersn/GNRC-Flowgraphs/wiki)
-- [Tony's GNU Tools](https://github.com/tandersn/GNRC-Flowgraphs)
-- [Release highlights](Release-Highlights)
-- [GitHub Pages Test](github-pages-test)
